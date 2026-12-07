@@ -1,0 +1,9 @@
+{
+    "name": "render-distance",
+    "hooks": [
+        {
+            "hook_id": "lib/managers/enemymanager",
+            "script_path": "mod.lua"
+        }
+    ]
+}
